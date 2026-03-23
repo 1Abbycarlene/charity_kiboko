@@ -1,0 +1,7 @@
+/* write your own code herere */
+/* optional global styles (Bootstrap handles most styling) */
+.product_img {
+  object-fit: contain;
+  width: 100%;
+  height: 200px;
+}
